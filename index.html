@@ -1,12 +1,17 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#241039">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071b40">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lorie's Games">
 <title>Lorie's Games</title>
+
+<link rel="apple-touch-icon" href="10D45612-18BF-48E4-88AA-D139CC0F5ADF.png">
+<link rel="icon" type="image/png" href="10D45612-18BF-48E4-88AA-D139CC0F5ADF.png">
 
 <style>
 * {
@@ -15,115 +20,131 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: radial-gradient(ellipse at top, #592b80, #241039 55%, #10091c);
-  color: #fff;
-  font-family: Georgia, serif;
+  background: radial-gradient(ellipse at top,#164b9c,#071b40 55%,#030b19);
+  color: #e8edf5;
+  font-family: Georgia,serif;
   text-align: center;
 }
 main {
-  max-width: 480px;
+  max-width: 600px;
   margin: auto;
-  padding: 40px 20px;
+  padding: 30px 18px;
 }
-.crown {
-  font-size: 65px;
-  color: #f5d477;
+.logo {
+  width: 240px;
+  max-width: 80%;
+  border-radius: 32px;
+  box-shadow: 0 0 35px #168aff66;
 }
 h1 {
-  color: #f5d477;
-  font-size: 36px;
-  margin: 8px 0;
+  font-size: 38px;
+  margin: 20px 0 8px;
+  color: #f1f5ff;
 }
 .subtitle {
-  color: #e8ce95;
-  letter-spacing: 3px;
-  font-size: 13px;
+  color: #c5d5ef;
+  letter-spacing: 4px;
+  font-size: 14px;
 }
 .tagline {
-  color: #e1cdea;
+  font-size: 19px;
   margin: 24px 0 32px;
 }
 .game {
   display: block;
-  padding: 24px 15px;
-  margin: 18px 0;
-  border: 2px solid #c9a449;
-  border-radius: 22px;
-  background: linear-gradient(135deg, #50276d, #2c1645);
-  box-shadow: 0 6px 20px #0005;
   text-decoration: none;
-  color: white;
+  color: inherit;
+  background: linear-gradient(145deg,#174781,#0b2147);
+  border: 2px solid #b9c8dc;
+  border-radius: 24px;
+  padding: 25px 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 24px #0005;
 }
 .game:active {
-  transform: scale(.97);
+  transform: scale(.98);
+}
+.game:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
 }
 .emoji {
-  font-size: 48px;
+  font-size: 44px;
 }
 h2 {
-  color: #ffe3a0;
-  font-size: 23px;
-  margin: 12px 0;
+  color: #f0f5ff;
+  font-size: 26px;
+  margin: 16px 0;
 }
 .description {
-  color: #e0cbea;
-  font-size: 14px;
+  color: #d3e1f5;
+  font-size: 17px;
 }
 .play {
   display: inline-block;
-  background: linear-gradient(135deg, #ffe5a0, #c59d44);
-  color: #261236;
-  padding: 12px 36px;
-  border-radius: 30px;
+  background: linear-gradient(135deg,#ffffff,#a4b7d0);
+  color: #09244d;
   font-weight: bold;
+  border-radius: 40px;
+  padding: 15px 36px;
+  margin-top: 10px;
 }
 footer {
-  margin-top: 35px;
-  color: #d9bc80;
-  font-size: 13px;
+  color: #c1d0e5;
+  font-size: 14px;
   line-height: 1.8;
+  padding: 20px 0;
 }
 </style>
 </head>
 
 <body>
 <main>
-  <div class="crown">♛</div>
-  <h1>Lorie's Games</h1>
-  <div class="subtitle">ROYAL COLLECTION</div>
-  <p class="tagline">Three Games. One Kingdom.</p>
 
-  <a class="game"
-    href="https://rhythm623.github.io/lories-potion-kingdom/">
-    <div class="emoji">🧪</div>
-    <h2>Potion Kingdom</h2>
-    <p class="description">A magical puzzle adventure.</p>
-    <span class="play">PLAY NOW</span>
-  </a>
+<img class="logo"
+src="10D45612-18BF-48E4-88AA-D139CC0F5ADF.png"
+alt="Lorie's Games polar bear mascot">
 
-  <a class="game"
-    href="https://rhythm623.github.io/lories-sudoku-kingdom/Classic.html">
-    <div class="emoji">👑</div>
-    <h2>Sudoku Kingdom</h2>
-    <p class="description">Challenge your royal mind.</p>
-    <span class="play">PLAY NOW</span>
-  </a>
+<h1>Lorie's Games</h1>
+<div class="subtitle">ROYAL COLLECTION</div>
+<p class="tagline">Three Games. One Kingdom.</p>
 
-  <a class="game"
-    href="https://rhythm623.github.io/lories-sudoku-kingdom/cats.html">
-    <div class="emoji">🐱</div>
-    <h2>Meowdoku Memory</h2>
-    <p class="description">A royal feline memory challenge.</p>
-    <span class="play">PLAY NOW</span>
-  </a>
+<a class="game"
+href="https://rhythm623.github.io/lories-potion-kingdom/">
+<div class="emoji">🧪</div>
+<h2>Potion Kingdom</h2>
+<p class="description">A magical puzzle adventure.</p>
+<span class="play">PLAY NOW</span>
+</a>
 
-  <footer>
-    Made with love, especially for Lorie. ❤️
-    <br>
-    PROJECT 623
-    <br>
-    v2.0 — Royal Collection Edition
-  </footer>
+<a class="game"
+href="https://rhythm623.github.io/lories-sudoku-kingdom/Classic.html">
+<div class="emoji">👑</div>
+<h2>Sudoku Kingdom</h2>
+<p class="description">Challenge your royal mind.</p>
+<span class="play">PLAY NOW</span>
+</a>
+
+<a class="game"
+href="https://rhythm623.github.io/lories-sudoku-kingdom/cats.html">
+<div class="emoji">🐱</div>
+<h2>Meowdoku Memory</h2>
+<p class="description">A royal feline memory challenge.</p>
+<span class="play">PLAY NOW</span>
+</a>
+
+<footer>
+💙 Made with love, especially for Lorie. 💙
+<br><br>
+100% Free • No Ads • No Subscriptions
+<br><br>
+Project 623 | Project 01
+<br>
+Lorie's Games • v3.0
+<br>
+Blue &amp; Silver Edition
+</footer>
+
 </main>
 </body>
 </html>
